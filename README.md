@@ -69,9 +69,9 @@ The dashboard enables stakeholders to shift from high-level executive KPIs to gr
 ```text
 ├── README.md                                           # Project documentation, insights & technical architecture
 ├── dashboard_preview.png                               # Full-screen preview of the interactive Tableau dashboard
-├── E-Commerce_Executive_Performance_Dashboard.twbx     # Packaged Tableau workbook with data extract & calculations
-└── data/
-    └── ecommerce_raw_dataset.xlsx                      # Raw e-commerce dataset (Orders, Products, Returns)
+├── E-Commerce Executive Performance Dashboard.twbx     # Packaged Tableau workbook with data extract & calculations
+└── Ecommerce_Raw_Dataset_1050Rows.xlsx                 # Raw e-commerce dataset (Orders, Products, Returns)
+
 ```
 
 ---
